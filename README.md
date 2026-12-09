@@ -28,8 +28,6 @@
 - อุปกรณ์ประกอบวงจรอื่น ๆ
 
 ## 4. เทคโนโลยีที่ใช้ (Software and Technologies)
-
-- ภาษา C
 - ESP-IDF
 - FreeRTOS
 - Wi-Fi
@@ -57,7 +55,7 @@
 
 ## 7. สถานะโครงงาน (Project Status)
 
-กำลังอยู่ในขั้นตอนการพัฒนา (In Progress)
+กำลังอยู่ในขั้นตอนการศึกษา (In Progress)
 
 ## 8. สมาชิกผู้จัดทำ (Project Members)
 
